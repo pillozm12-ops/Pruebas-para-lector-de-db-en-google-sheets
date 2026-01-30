@@ -1,5 +1,5 @@
 // PON AQUÍ TU URL /exec DE APPS SCRIPT
-const WEB_APP_URL = "PEGA_AQUI_TU_URL";
+const WEB_APP_URL = https://script.google.com/macros/s/AKfycby1KYCMxhnjVXeXufZNC5gj_a84A9Rz8a8UksrGHGLMnNS-rKXKUB2gPHFkb63_gTZA8g/exec";
 
 const refreshBtn = document.getElementById("refresh");
 const msg = document.getElementById("msg");
